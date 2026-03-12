@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/raft",
+    "crates/network",
+    "crates/wasm",
+]
+resolver = "2"
+
+[profile.release]
+lto = true
+opt-level = 'z'
+codegen-units = 1

@@ -1,0 +1,12 @@
+[package]
+name = "nexus-raft"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nexus-core = { path = "../core" }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+wasm-bindgen-test = "0.3"

@@ -1,0 +1,21 @@
+[package]
+name = "nexus-wasm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wasm-bindgen = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde-wasm-bindgen = "0.5"
+js-sys = "0.3"
+futures = "0.3"
+nexus-core = { path = "../core" }
+nexus-raft = { path = "../raft" }
+nexus-network = { path = "../network" }
+
+[dependencies.web-sys]
+version = "0.3"
+features = ["console", "Window", "Event", "EventTarget", "MessageEvent"]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
